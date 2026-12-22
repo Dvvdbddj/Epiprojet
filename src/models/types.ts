@@ -1,5 +1,3 @@
-import { } from "./../vaultServices";
-
 export interface CredentialEntry {
     id: string;
     site: string;
@@ -9,7 +7,7 @@ export interface CredentialEntry {
     updatedAt: string;
 }
 
-export interface EncryptedData {
+export interface EncryptedVault {
     salt: string;
     iv: string;
     authTag: string;
@@ -17,5 +15,9 @@ export interface EncryptedData {
 }
 
 export interface GeneratorOptions {
-
+    length: number;
+    uppercaseLetter: boolean;
+    lowercaseLetter: boolean;
+    digits: boolean;
+    symbols: boolean;
 }
