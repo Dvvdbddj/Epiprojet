@@ -9,8 +9,11 @@ export interface CredentialEntry {
     updatedAt: string;
 }
 
-export interface EncryptedVault {
-
+export interface EncryptedData {
+    salt: string;
+    iv: string;
+    authTag: string;
+    ciphertext: string;
 }
 
 export interface GeneratorOptions {
