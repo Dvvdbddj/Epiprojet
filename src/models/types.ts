@@ -1,10 +1,12 @@
+import { } from "./../vaultServices";
+
 export interface CredentialEntry {
-    id: number;
+    id: string;
     site: string;
     username: string;
     password: string;
-    createdAt: Date;
-    updatedAt: Date;
+    createdAt: string;
+    updatedAt: string;
 }
 
 export interface EncryptedVault {
